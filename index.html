@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <h1>MY FAVOURITE MUSICS</h1>
+    </nav>
+    <div class="inputInfo">
+        <label for="artist-name">Artist's Name: </label>
+        <input type="text" class="artist_name" id="artist-name"  placeholder= "Write your favourite Artist's name" ><br/><br/>
+        <label for="page">Page: </label>
+        <input type="text" class="page" id="page-name" value=" " ><br/>
+        <ul id="song-list">
+        </ul>
+        <button type="button" onclick="getUser()">SEARCH</button>
+    </div>  
+    
+    <div id="cardInfo">
+    </div>
+
+
+    <script src="./App.js"></script>
+</body>
+</html>
