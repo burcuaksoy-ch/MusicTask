@@ -27,8 +27,8 @@ async function getUser() {
 
 
         const data = await response.json();
-cardInfo.innerHTML = data.recordings.map(recording => `
-    <div class="card"> 
+        cardInfo.innerHTML = data.recordings.map(recording => `
+        <div class="card"> 
         <h3>${recording.releases[0].title}</h2>
         <h4>${recording.title}</h4>
     </div>
